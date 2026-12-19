@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 133,
+  "count": 169,
   "files": {
     "frames/cmt_locket.png": {
       "size": 671639,
@@ -533,6 +533,150 @@
     "stickers/stk_tai_tho.png": {
       "size": 151242,
       "sha256": "7c552a62cb423d1898b232c55ac62fd30bed1c1d8ec55d25552273ad7e0a94af"
+    },
+    "stickers/stk_new_noel_candy_heart.svg": {
+      "size": 21088,
+      "sha256": "5ab06841841b5d6e690f6333241a517fab39007fab0939e0f5e34779f6ce082e"
+    },
+    "stickers/stk_new_noel_christmas_tree.svg": {
+      "size": 17940,
+      "sha256": "938667262997f7a08230d385e6887ec2b0255fbeb6261aae7978a3fa5987acaa"
+    },
+    "stickers/stk_new_noel_gift_box.svg": {
+      "size": 20112,
+      "sha256": "6e4d31662687b7c5459def4178e3aea0204c7cab11ddb2186a216886b7d4e52a"
+    },
+    "stickers/stk_new_noel_gingerbread.svg": {
+      "size": 15688,
+      "sha256": "937b859a94359f69bc47ed8205ac5665c2454e1eb82aa9090250b1ccbc61d451"
+    },
+    "stickers/stk_new_noel_hot_cocoa.svg": {
+      "size": 20012,
+      "sha256": "c28d1c9736c96a9d288d5522e678e48d739e91f4b9f78ea947a8b985a96f5bc4"
+    },
+    "stickers/stk_new_noel_penguin.svg": {
+      "size": 20240,
+      "sha256": "270c3eca5d4d483a64227ff74085d4bdc6ff241c1c73a10ccd8f051a1d724281"
+    },
+    "stickers/stk_new_noel_reindeer.svg": {
+      "size": 22104,
+      "sha256": "fc8a0a1bb47bc3da7c47332ab5d1db2baacf08654e4901b51aa4ae4d582ff41b"
+    },
+    "stickers/stk_new_noel_snow_globe.svg": {
+      "size": 19700,
+      "sha256": "262c1ce8a149d94d9673c03158549191933e8dac1250a75acbfb6b88e8956532"
+    },
+    "stickers/stk_new_noel_snowman.svg": {
+      "size": 21256,
+      "sha256": "bf71479089a383be707ff2c5e686ac8b7964ebe08baeb1b712e30b39a5cec10f"
+    },
+    "stickers/stk_new_summer_airplane_window.svg": {
+      "size": 16424,
+      "sha256": "53f290ffaab42a9fd774231559e84474c409edfcb3bfd38ce0c09aeb809ef688"
+    },
+    "stickers/stk_new_summer_backpack.svg": {
+      "size": 15272,
+      "sha256": "f71f1835a2d7c3f48071653e968156d81e0553cc1b0fda72a24181acc9df2d00"
+    },
+    "stickers/stk_new_summer_beach_umbrella.svg": {
+      "size": 16184,
+      "sha256": "da8e028a8bcb18b0b6c307abe1b5b7cadbd2680f2819ab3eac210b4773350aff"
+    },
+    "stickers/stk_new_summer_camera.svg": {
+      "size": 15736,
+      "sha256": "948303de31d42dfe074bc156097836d1e0f83b984ceb7cd81b19b4db094a6873"
+    },
+    "stickers/stk_new_summer_coconut_drink.svg": {
+      "size": 18340,
+      "sha256": "a6731d5b2819ec97ec61b181d067fa5d939ca5c77bed2fa9452bc1b44ab554df"
+    },
+    "stickers/stk_new_summer_ice_cream.svg": {
+      "size": 14440,
+      "sha256": "2c2f840e3508b46a063ed7c69d49ceb1e4c4bcd7c8e35f71374c26a0b504e637"
+    },
+    "stickers/stk_new_summer_picnic_basket.svg": {
+      "size": 19244,
+      "sha256": "eba2d15474bbda302c6d2d815f8dca68f6a13ddff93d8bfe802a706855445465"
+    },
+    "stickers/stk_new_summer_sunflower.svg": {
+      "size": 17000,
+      "sha256": "79c98ab9087f1c54ea0f845850653ccc1fe4a66ee1cdcf0a35a6e0d59c1bae16"
+    },
+    "stickers/stk_new_summer_surfboard.svg": {
+      "size": 15456,
+      "sha256": "5890ac5ac59ac21208b252969499949b73c4f61c044f62a073313e8b28c233ca"
+    },
+    "stickers/stk_new_tet_banh_chung.svg": {
+      "size": 21360,
+      "sha256": "70a0f4fe1a8322ec218c78fb0f4033145fc88446bf69afa70694107c57ebbd52"
+    },
+    "stickers/stk_new_tet_firecracker.svg": {
+      "size": 21796,
+      "sha256": "8dfafa01c2ba50a5d6684dc2ea12e9113fc248a7053d02ca2383806d7ec2576d"
+    },
+    "stickers/stk_new_tet_lantern.svg": {
+      "size": 17968,
+      "sha256": "b3d58d31d34e56f1d4a959ecf4834e5a3a5d966e4d4fa223ac5d92eedde81acb"
+    },
+    "stickers/stk_new_tet_lion_dance.svg": {
+      "size": 25572,
+      "sha256": "b92e05dfc19ae645ef82b57d672c1f96950c0a568f31df7abe52e9efc2308f25"
+    },
+    "stickers/stk_new_tet_lucky_cat.svg": {
+      "size": 26560,
+      "sha256": "febdcfda9fb2ef41d295431323ddff9010e19d917fbc99a46a20107452eb9260"
+    },
+    "stickers/stk_new_tet_lucky_envelope.svg": {
+      "size": 17068,
+      "sha256": "bf13e6d55f106a7fcc84d1f68c205336015291bcdb57e085d6d98b0833f5c138"
+    },
+    "stickers/stk_new_tet_mooncake.svg": {
+      "size": 23020,
+      "sha256": "cbd5df998522abd5ad53769acb89b7eb2ecc76f076583dbac302640c9df3898b"
+    },
+    "stickers/stk_new_tet_peach_blossom.svg": {
+      "size": 23752,
+      "sha256": "8d462b6d96394a67e2053010a169625b06922bb4fcdfe4cf81a9f4ebd9ade662"
+    },
+    "stickers/stk_new_tet_watermelon.svg": {
+      "size": 17372,
+      "sha256": "6dd66d1ff604bb3b676bbdd166e48e1d035ddabb7df79029d791fc143b2fed29"
+    },
+    "stickers/stk_new_valentine_couple_coffee.svg": {
+      "size": 19896,
+      "sha256": "6ed3a7fe901b46de9f95159fc66d72a16c913c9b3b1015e7255f2e90173f9258"
+    },
+    "stickers/stk_new_valentine_cupid_bow.svg": {
+      "size": 16540,
+      "sha256": "31d3d3720b931a03aedbe4e40c04cebd73695e3120360aa860d3d259b0073a81"
+    },
+    "stickers/stk_new_valentine_diamond_ring.svg": {
+      "size": 19180,
+      "sha256": "731cd4d4016dc1a6c78053462269a7413129b2fe8c320f8ba8dd6dc0a6c63932"
+    },
+    "stickers/stk_new_valentine_heart_balloon.svg": {
+      "size": 15380,
+      "sha256": "4952305477de5d1d01e10b56b624af78b2cbcd7077f9dc1e9fff96efc27ee7f7"
+    },
+    "stickers/stk_new_valentine_love_birds.svg": {
+      "size": 16036,
+      "sha256": "4578796c94d924214cefc2495aae32085d927eb10d94b00bf46603d45114de1a"
+    },
+    "stickers/stk_new_valentine_love_letter.svg": {
+      "size": 17428,
+      "sha256": "9271a1ac02f067274173ad9f1cd09e07a3f33a052450318cb2e2a482e85193ec"
+    },
+    "stickers/stk_new_valentine_rose_bouquet.svg": {
+      "size": 26960,
+      "sha256": "be6f1606300bf7ed9c7450440669ae7ee07b26570054bc752f5aae450a0f384b"
+    },
+    "stickers/stk_new_valentine_sakura_wreath.svg": {
+      "size": 25020,
+      "sha256": "7003f72dff5f669c13e559a8f32a4937cf31cf9dcc0de67f1744e2b715942ee5"
+    },
+    "stickers/stk_new_valentine_teddy_heart.svg": {
+      "size": 19832,
+      "sha256": "106a19f9cba6cffce49d07931d511ed7f7ab014f4ce5b128df553256b167e3d8"
     }
   }
 }
